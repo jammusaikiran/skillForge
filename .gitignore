@@ -1,0 +1,32 @@
+# Global ignores
+node_modules/
+dist/
+.env
+.env.local
+logs/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Frontend (Vite)
+client/node_modules/
+client/dist/
+client/.env
+client/.vite/
+client/.parcel-cache/
+client/.next/
+client/.nuxt/
+client/.cache/
+
+# Backend (Express)
+server/node_modules/
+server/dist/
+server/.env
+server/logs/
+server/debug.log
+
+# Ignore npm/yarn/pnpm lock files (optional)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
